@@ -1,0 +1,17 @@
+#BlueJ class context
+#Fri Dec 11 22:49:17 ICT 2026
+comment0.target=Player
+comment0.text=\r\n One participant\: has a name, a running score, and (for the current game)\r\n a side\: a symbol (X or O) and an id used to mark cells on the board.\r\n
+comment1.params=name
+comment1.target=Player(java.lang.String)
+comment2.params=name symbol id
+comment2.target=Player(java.lang.String, java.lang.String, int)
+comment3.params=symbol id
+comment3.target=void setSide(java.lang.String, int)
+comment4.target=void addWin()
+comment5.target=java.lang.String getName()
+comment6.target=java.lang.String getSymbol()
+comment7.target=int getId()
+comment8.target=int getScore()
+comment9.target=void resetScore()
+numComments=10

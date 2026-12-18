@@ -1,0 +1,9 @@
+#BlueJ class context
+#Fri Dec 11 22:50:31 ICT 2026
+comment0.target=WinChecker
+comment0.text=\r\n Write a description of class WinChecker here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=grid lastMove
+comment1.target=boolean checkWin(int[][], Move)
+comment2.params=grid r c dRow dCol playerId
+comment2.target=int countOneSide(int[][], int, int, int, int, int)
+numComments=3

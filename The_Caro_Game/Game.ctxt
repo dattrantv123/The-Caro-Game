@@ -1,0 +1,22 @@
+#BlueJ class context
+#Fri Dec 11 23:06:40 ICT 2026
+comment0.target=Game
+comment0.text=\r\n Write a description of class Game here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=Game()
+comment10.target=void resetGame()
+comment11.params=args
+comment11.target=void main(java.lang.String[])
+comment2.params=chosen
+comment2.target=void applyPlayers(Player[])
+comment3.target=void changePlayers()
+comment4.target=void initEvents()
+comment5.params=e
+comment5.target=void actionPerformed(java.awt.event.ActionEvent)
+comment6.params=e
+comment6.target=void actionPerformed(java.awt.event.ActionEvent)
+comment7.params=e
+comment7.target=void actionPerformed(java.awt.event.ActionEvent)
+comment8.params=row col
+comment8.target=void handleMove(int, int)
+comment9.target=void restartGame()
+numComments=12
