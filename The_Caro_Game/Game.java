@@ -49,9 +49,11 @@ public class Game
     private void changePlayers() {
         Player[] chosen = ui.askPlayers(roster);
         if (chosen == null) return;       // hủy: giữ nguyên ván hiện tại
+        
         // Người rời ván không còn mang ký hiệu cũ
         if (playerX != null) playerX.setSide("", 0);
         if (playerO != null) playerO.setSide("", 0);
+        
         applyPlayers(chosen);
         board.reset();
         ui.resetBoardUI();
@@ -99,10 +101,12 @@ public class Game
 
         if (board.checkWin(move)) {
             gameOver = true;
-            currentPlayer.addWin();
-            ui.showScores(roster, playerX, playerO);
             ui.setStatus(currentPlayer.getName() + " WINS!");
             ui.showMessage("Congratulations! " + currentPlayer.getName() + " wins!");
+            
+            currentPlayer.addWin();
+            ui.showScores(roster, playerX, playerO);
+            
             restartGame();
             return;
         }

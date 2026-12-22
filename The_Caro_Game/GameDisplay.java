@@ -42,6 +42,7 @@ public class GameDisplay extends JFrame
         topPanel.add(statusLabel, BorderLayout.WEST);
         topPanel.add(buttonPanel, BorderLayout.EAST);
         add(topPanel, BorderLayout.NORTH);
+        
         // Lưới bàn cờ
         JPanel boardPanel = new JPanel(new GridLayout(size, size));
         buttons = new JButton[size][size];
@@ -93,7 +94,7 @@ public class GameDisplay extends JFrame
         changePlayersButton.addActionListener(listener);
     }
 
-    /** Shows every registered player with their score; marks the two who are playing. */
+    // Shows every registered player with their score; marks the two who are playing. */
     public void showScores(List<Player> all, Player playerX, Player playerO) {
         scoreModel.clear();
         for (Player p : all) {
